@@ -144,6 +144,3 @@ The survey records each student's name and USN together with sensitive answers. 
 - Results for small groups, such as the "Other" gender category, can change a lot with a single response.
 - The data is self-reported, so answers reflect how students see their own experience.
 
-## Authors
-
-Add your names here.
